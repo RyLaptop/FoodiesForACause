@@ -31,3 +31,6 @@ create policy "anon insert" on officer_applications for insert to anon with chec
 
 grant usage on schema public to anon;
 grant insert on officer_applications to anon;
+
+-- Officer login: allow officer_data() to read this table. Add 'officer_applications' to the allowed-table array
+-- in the function's `if p_table <> all (array[...])` check (done 2026-12-09), then the Officer applications tab works.

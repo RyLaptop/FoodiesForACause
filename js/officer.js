@@ -11,7 +11,8 @@ const TABLES = {
   signups_social: {label: "Social sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "not_attending_reason", "needs_ride", "can_give_rides"]},
   signups_fundraiser: {label: "Fundraiser sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "not_attending_reason", "can_bake", "needs_ride", "can_give_rides"]},
   members: {label: "Members", cols: ["created_at", "name", "email", "phone", "uin", "class_year"]},
-  contact_messages: {label: "Contact messages", cols: ["created_at", "name", "email", "message"]}
+  contact_messages: {label: "Contact messages", cols: ["created_at", "name", "email", "message"]},
+  officer_applications: {label: "Officer applications", cols: ["created_at", "name", "email", "phone", "equal_interest", "ftv_rank", "social_rank", "outreach_rank", "leadership_experience", "relevant_experience", "why_officer", "has_car", "has_kitchen", "gpa_above_25", "hours_10_next_semester", "graduation", "hours_per_week", "can_attend_meetings", "favorite_food"]}
 };
 let current = "summary", rows = [], auth = null; // auth = {email, code}, kept in this tab only
 
@@ -173,7 +174,7 @@ function render() {
   const body = t.createTBody();
   for (const r of list) {
     const tr = body.insertRow();
-    for (const c of cols) { const td = tr.insertCell(); td.textContent = cell(c, r[c]); if (c === "note" || c === "message") td.className = "wrap"; }
+    for (const c of cols) { const td = tr.insertCell(); td.textContent = cell(c, r[c]); if (["note", "message", "leadership_experience", "relevant_experience", "why_officer"].includes(c)) td.className = "wrap"; }
   }
   let s = list.length + " row" + (list.length === 1 ? "" : "s");
   if (current === "ftv_rsvps") s += ", " + list.reduce((n, r) => n + (r.party_size || 0), 0) + " meals";
