@@ -766,10 +766,11 @@ footer.site-footer .footer-bottom a:hover {
 }
 .ftv-banner-inner {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 20px;
 }
 .ftv-banner-title {
   font-size: 1.5rem;
@@ -875,7 +876,6 @@ a.card:hover { text-decoration: none; }
 
   .footer-wrap { flex-direction: column; gap: 26px; }
 
-  .ftv-banner-inner { flex-direction: column; align-items: flex-start; text-align: left; }
   .ftv-banner-btn { width: 100%; text-align: center; }
 
 }
@@ -921,6 +921,15 @@ a.card:hover { text-decoration: none; }
   .flyer-feature { grid-template-columns: 1fr; padding: 1rem; }
   .flyer-feature .flyer { max-width: 360px; margin: 0 auto; }
 }
+
+/* Officer application: position descriptions */
+.pos-info { max-width: 560px; margin: 0 auto 1.75rem; text-align: center; }
+.pos-info .pos-btns { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 0.6rem; }
+.pos-info .pos-btns .btn[aria-expanded="true"] { background: var(--gold); border-color: var(--gold); color: var(--maroon-deep); }
+.pos-info .pos-panel { text-align: left; margin-top: 1rem; padding: 1rem 1.25rem; background: #fff; border: 1px solid var(--border); border-radius: 8px; }
+.pos-info .pos-panel h3 { margin: 0 0 0.5rem; color: var(--maroon); }
+.pos-info .pos-panel p { margin: 0; }
+.pos-info .pos-all { text-align: left; margin-top: 1.25rem; }
 
 /* Native sign-up form */
 .native-form { max-width: 560px; margin: 0 auto; }

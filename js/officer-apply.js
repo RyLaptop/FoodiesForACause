@@ -43,3 +43,10 @@ $("af").addEventListener("submit", async e => {
   } catch (err) { say("Network error. Please try again."); }
   btn.disabled = false;
 });
+
+// Position description buttons: click to open, click again to close, one open at a time.
+document.querySelectorAll("[data-pos]").forEach(b => b.addEventListener("click", () => {
+  const open = b.getAttribute("aria-expanded") !== "true";
+  document.querySelectorAll("[data-pos]").forEach(x => { x.setAttribute("aria-expanded", "false"); $("pos-" + x.dataset.pos).hidden = true; });
+  if (open) { b.setAttribute("aria-expanded", "true"); $("pos-" + b.dataset.pos).hidden = false; }
+}));
