@@ -2,6 +2,12 @@
 const SB = "https://rtzmvgpomudzxumlnmyh.supabase.co", KEY = "sb_publishable_GX60hLmCo8t7SU48Zkee1w_gr79c7MJ";
 const $ = id => document.getElementById(id);
 const EV = window.SIGNUP_EVENT; // set on pages tied to one dated event (see ftv-volunteer.html)
+// Past event: hide the form and say so.
+if (EV && EV.date < new Date().toLocaleDateString("en-CA")) {
+  document.querySelectorAll("form.native-form, .need-grid, .form-intro, .form-note, .manage-line").forEach(el => { el.hidden = true; });
+  const box = document.querySelector("main section .container");
+  if (box) box.insertAdjacentHTML("afterbegin", '<p class="form-intro"><strong>This event has passed.</strong> Sign-ups are closed. See the <a href="calendar.html">calendar</a> for what is next.</p>');
+}
 async function loadCounts() {
   if (!EV) return;
   try {
@@ -28,7 +34,35 @@ async function loadCounts() {
 loadCounts();
 const say = (t, ok) => { const m = $("msg"); m.textContent = t; m.className = "form-msg " + (ok ? "ok" : "err"); };
 const sf = $("sf");
+const TAMU_EMAIL = /^[^@\s]+@([a-z0-9-]+\.)*tamu\.edu$/i;
 if (sf) {
+  // Officers who say they can't attend get a required "Why?" box. is_officer() (supabase-officer-absence.sql) answers yes/no only.
+  const attName = sf.elements.attending ? "attending" : "volunteering";
+  const attFs = sf.querySelector('input[name="' + attName + '"]').closest("fieldset");
+  const why = document.createElement("div");
+  why.hidden = true;
+  why.innerHTML = '<label for="why">Why?</label><textarea id="why" name="why" maxlength="500"></textarea>';
+  attFs.after(why);
+  const officerCache = {};
+  const isOfficer = async email => {
+    email = email.trim().toLowerCase();
+    if (!TAMU_EMAIL.test(email)) return false;
+    if (!(email in officerCache)) {
+      try {
+        const r = await fetch(SB + "/rest/v1/rpc/is_officer", {method: "POST", headers: {apikey: KEY, Authorization: "Bearer " + KEY, "Content-Type": "application/json"}, body: JSON.stringify({p_email: email})});
+        officerCache[email] = r.ok && (await r.json()) === true;
+      } catch (e) { return false; }
+    }
+    return officerCache[email];
+  };
+  let whyTimer;
+  const syncWhy = () => {
+    clearTimeout(whyTimer);
+    if (sf.elements[attName].value !== "no") { why.hidden = true; return; }
+    whyTimer = setTimeout(async () => { why.hidden = !(sf.elements[attName].value === "no" && await isOfficer(sf.elements.email.value)); }, 300);
+  };
+  sf.addEventListener("change", syncWhy);
+  sf.elements.email.addEventListener("input", syncWhy);
   // Screener form: the cert dropdown only shows when "Yes" is picked, and "Other" asks for a description.
   const syncCert = () => {
     if (!$("cert-wrap")) return;
@@ -44,7 +78,7 @@ if (sf) {
     const name = (d.get("name") || "").trim(), phone = (d.get("phone") || "").trim(), email = (d.get("email") || "").trim();
     if (name.length < 2) return say("Please enter your full name.");
     if (phone.replace(/\D/g, "").length < 7) return say("Please enter a valid phone number.");
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return say("Please enter a valid email.");
+    if (!TAMU_EMAIL.test(email)) return say("Please enter your TAMU email (it ends in tamu.edu).");
     const table = {ftv: "signups_ftv", service: "signups_service", social: "signups_social", fundraiser: "signups_fundraiser"}[f.dataset.form];
     const body = {name, phone, email};
     if (EV) body.event_date = EV.date;
@@ -52,6 +86,11 @@ if (sf) {
       const v = d.get(k);
       if (!v) return say("Please answer every question.");
       body[k === "volunteering" ? "attending" : k] = v === "yes";
+    }
+    if (body.attending === false && await isOfficer(email)) {
+      const reason = (d.get("why") || "").trim();
+      if (reason.length < 2) { why.hidden = false; return say("Please tell us why you can't attend."); }
+      body.not_attending_reason = reason;
     }
     // FTV role (handout | cook | screener). The role's own flag mirrors the "will you be volunteering" answer.
     const role = f.dataset.role;
@@ -85,7 +124,7 @@ if (sf) {
         body: JSON.stringify(body)
       });
       if (r.ok) {
-        f.reset(); syncCert();
+        f.reset(); syncCert(); why.hidden = true;
         say((f.dataset.thanks || "Thank you! You're signed up.") + (noTraining ? " Since you have no vitals training yet, watch for an email 1 week before the event to schedule your 1-hour in-person training." : ""), true);
         loadCounts();
       }

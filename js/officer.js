@@ -6,10 +6,10 @@ const $ = id => document.getElementById(id);
 const TABLES = {
   summary: {label: "Summary", cols: []},
   ftv_rsvps: {label: "Meal RSVPs", cols: ["created_at", "event_date", "name", "party_size", "contact", "note", "photo_release"]},
-  signups_ftv: {label: "FTV volunteers", cols: ["created_at", "event_date", "name", "phone", "email", "role", "attending", "vitals_trained", "vitals_cert", "needs_ride", "can_give_rides"]}, // CSV + search; the screen shows one table per role (FTV_ROLES)
-  signups_service: {label: "Service sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "needs_ride", "can_give_rides"]},
-  signups_social: {label: "Social sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "needs_ride", "can_give_rides"]},
-  signups_fundraiser: {label: "Fundraiser sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "can_bake", "needs_ride", "can_give_rides"]},
+  signups_ftv: {label: "FTV volunteers", cols: ["created_at", "event_date", "name", "phone", "email", "role", "attending", "not_attending_reason", "vitals_trained", "vitals_cert", "needs_ride", "can_give_rides"]}, // CSV + search; the screen shows one table per role (FTV_ROLES)
+  signups_service: {label: "Service sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "not_attending_reason", "needs_ride", "can_give_rides"]},
+  signups_social: {label: "Social sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "not_attending_reason", "needs_ride", "can_give_rides"]},
+  signups_fundraiser: {label: "Fundraiser sign-ups", cols: ["created_at", "event_date", "name", "phone", "email", "attending", "not_attending_reason", "can_bake", "needs_ride", "can_give_rides"]},
   members: {label: "Members", cols: ["created_at", "name", "email", "phone", "uin", "class_year"]},
   contact_messages: {label: "Contact messages", cols: ["created_at", "name", "email", "message"]}
 };
@@ -18,7 +18,7 @@ let current = "summary", rows = [], auth = null; // auth = {email, code}, kept i
 // Rows from before roles existed (role is null) match by their old flags, same as the sign-up page counters.
 const inRole = (r, role) => r.role ? r.role === role : !!({cook: r.can_cook, screener: r.associate_screener, handout: r.attending})[role];
 const roleOf = r => r.role || (r.associate_screener ? "screener" : r.can_cook ? "cook" : "handout");
-const FTV_BASE = ["created_at", "event_date", "name", "phone", "email", "role", "attending"], FTV_RIDES = ["needs_ride", "can_give_rides"];
+const FTV_BASE = ["created_at", "event_date", "name", "phone", "email", "role", "attending", "not_attending_reason"], FTV_RIDES = ["needs_ride", "can_give_rides"];
 const FTV_ROLES = [
   ["cook", "Cooks", [...FTV_BASE, ...FTV_RIDES]],
   ["handout", "Food handout", [...FTV_BASE, ...FTV_RIDES]],

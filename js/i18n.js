@@ -60,6 +60,17 @@
     "Join In": "Únete", "Get Involved": "Participa", "Lend a Hand": "Echa una mano",
     "Mark Your Calendar": "Marca tu calendario", "Happening Now": "Sucediendo ahora",
     "Coming Up": "Próximamente", "Up Next": "A continuación", "Next Event": "Próximo evento",
+    "Past Food Drive": "Colecta de alimentos pasada", "Ended": "Terminó", "Where We Collected": "Dónde recolectamos",
+    "No meetings are scheduled right now. We will post the next general meeting here.": "No hay reuniones programadas por ahora. Publicaremos aquí la próxima reunión general.",
+    "No service events are scheduled right now. Check back soon.": "No hay eventos de servicio programados por ahora. Vuelve pronto.",
+    "No fundraisers are scheduled right now. Check back soon.": "No hay recaudaciones programadas por ahora. Vuelve pronto.",
+    "No social events are scheduled right now. Check back soon.": "No hay eventos sociales programados por ahora. Vuelve pronto.",
+    "Held on this date.": "Realizada en esta fecha.", "Location not posted": "Lugar no publicado",
+    "Our next Feed The Valley event is still being planned. We will post the date here and on the calendar.": "Nuestro próximo evento de Feed The Valley aún se está planeando. Publicaremos la fecha aquí y en el calendario.",
+    "Our third Feed The Valley event, held on 12/5. Menu: sloppy joes with green beans.": "Nuestro tercer evento de Feed The Valley, realizado el 5/12. Menú: sloppy joes con ejotes.",
+    "Our next Feed The Valley is coming soon": "Nuestro próximo Feed The Valley llega pronto",
+    "Our December 5 event fed 100 people. We will post the next date here. Check the page to see what we have done so far.": "Nuestro evento del 5 de diciembre alimentó a 100 personas. Publicaremos aquí la próxima fecha. Visita la página para ver lo que hemos hecho hasta ahora.",
+    "See Feed The Valley": "Ver Feed The Valley",
     "Impact": "Impacto", "Where we've been": "Dónde hemos estado", "Learning": "Aprendizaje",
     "Volunteering": "Voluntariado", "Planning Service & Fundraisers": "Planificación de servicio y recaudaciones",
     "Members help plan upcoming volunteer events and fundraisers for local food banks.":
@@ -297,7 +308,8 @@
     "Meals packed and ready to hand out": "Comidas empacadas y listas para repartir",
     "Our volunteers after the event": "Nuestros voluntarios después del evento",
     "Reserve a Meal": "Reserva una comida", "RSVP for a free meal": "Confirma tu asistencia para una comida gratis",
-    "Reserve a free meal at our next Feed The Valley event.": "Reserva una comida gratis en nuestro próximo evento de Feed The Valley.",
+    "Reserve a free meal of sloppy joes with green beans at our next Feed The Valley event.": "Reserva una comida gratis de sloppy joes con ejotes en nuestro próximo evento de Feed The Valley.",
+    "Menu": "Menú", "Sloppy joes with green beans": "Sloppy joes con ejotes", "Menu: sloppy joes with green beans": "Menú: sloppy joes con ejotes",
     "Reserve my meal": "Reservar mi comida", "Meals Still Available": "Comidas aún disponibles",
     "We will post the location and food here once they are set.": "Publicaremos aquí el lugar y la comida cuando estén definidos.",
     "How many people are you reserving for?": "¿Para cuántas personas reservas?",
@@ -454,6 +466,9 @@
     "Social sign-ups": "Inscripciones a eventos sociales", "FTV volunteers": "Voluntarios de FTV", 
     "Click to Join!": "¡Haz clic para unirte!", "Photos": "Fotos", "Service:": "Servicio:",
     "Koldus Building, Room 146 •": "Edificio Koldus, Salón 146 •", "AGLS Building, Room 419 •": "Edificio AGLS, Salón 419 •",
+    "TAMU email": "Correo TAMU", "Why?": "¿Por qué?",
+    "Please enter your TAMU email (it ends in tamu.edu).": "Ingresa tu correo TAMU (termina en tamu.edu).",
+    "Please tell us why you can't attend.": "Cuéntanos por qué no puedes asistir.",
     "Pizza": "Pizza", "Donuts": "Donas", "Cookies": "Galletas", "Alaqmar Ratlamwala": "Alaqmar Ratlamwala"
   };
 

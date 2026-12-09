@@ -10,7 +10,7 @@ $("mf").addEventListener("submit", async e => {
   const name = v("name"), phone = v("phone"), email = v("email"), uin = v("uin"), class_year = v("class_year");
   if (name.length < 2) return say("Please enter your full name.");
   if (phone.replace(/\D/g, "").length < 10) return say("Please enter a valid phone number.");
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return say("Please enter a valid email.");
+  if (!/^[^@\s]+@([a-z0-9-]+\.)*tamu\.edu$/i.test(email)) return say("Please enter your TAMU email (it ends in tamu.edu).");
   if (!/^\d{9}$/.test(uin)) return say("UIN must be 9 digits.");
   if (!class_year) return say("Please select your class year.");
   const btn = $("go"); btn.disabled = true; say("");
