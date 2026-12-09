@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Officer Application | Foodies For A Cause</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/i18n.js"></script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Foodies For A Cause logo" class="logo-mark-img" onerror="this.style.display='none'">
+      Foodies For A Cause
+    </a>
+    <nav>
+      <button class="nav-toggle-mobile" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
+      <ul id="primary-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li class="has-dropdown">
+          <details>
+            <summary class="dropdown-toggle">Events <span>&#9662;</span></summary>
+            <div class="dropdown-menu">
+              <a href="events/fundraisers.html">Fundraisers</a>
+              <a href="events/service.html">Service Events</a>
+              <a href="events/social.html">Social Events</a>
+              <a href="events/food-drives.html">Food Drives</a>
+            </div>
+          </details>
+        </li>
+        <li><a href="feed-the-valley.html">Feed The Valley</a></li>
+        <li><a href="officers.html">Officers</a></li>
+        <li><a href="calendar.html">Calendar</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://www.zeffy.com/en-US/donation-form/help-feed-those-in-need" target="_blank" rel="noopener" class="nav-cta">Donate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section class="page-hero">
+  <h1>Officer Application</h1>
+  <p>Apply to be our newest Feed The Valley, Social, or Outreach Officer.</p>
+</section>
+
+<section>
+  <div class="container">
+    <form id="af" class="native-form" novalidate>
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required maxlength="100">
+      <label for="email">TAMU email</label>
+      <input id="email" name="email" type="email" autocomplete="email" placeholder="netid@tamu.edu" required maxlength="254">
+      <label for="phone">Phone number</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" required maxlength="20">
+
+      <fieldset class="yn">
+        <legend>Rank the positions from 1 (most interested) to 3 (least interested)</legend>
+        <div id="ranks">
+        <label for="ftv_rank">Feed The Valley Officer</label>
+        <select id="ftv_rank" name="ftv_rank"><option value="">Rank</option><option value="1">1 (most interested)</option><option value="2">2</option><option value="3">3 (least interested)</option></select>
+        <label for="social_rank">Social Officer</label>
+        <select id="social_rank" name="social_rank"><option value="">Rank</option><option value="1">1 (most interested)</option><option value="2">2</option><option value="3">3 (least interested)</option></select>
+        <label for="outreach_rank">Outreach Officer</label>
+        <select id="outreach_rank" name="outreach_rank"><option value="">Rank</option><option value="1">1 (most interested)</option><option value="2">2</option><option value="3">3 (least interested)</option></select>
+        </div>
+        <label class="opt" style="margin-top:0.8rem;"><input id="equal" type="checkbox" name="equal_interest"> I'm equally interested in all three</label>
+      </fieldset>
+
+      <label for="leadership">Describe your past leadership experience</label>
+      <textarea id="leadership" name="leadership_experience" required maxlength="3000"></textarea>
+      <label for="relevant">Describe any past experience that relates to the position(s) you are interested in</label>
+      <textarea id="relevant" name="relevant_experience" required maxlength="3000"></textarea>
+      <label for="why">Why do you want to be an FFAC officer?</label>
+      <textarea id="why" name="why_officer" required maxlength="3000"></textarea>
+
+      <fieldset class="yn">
+        <legend>Do you own a car?</legend>
+        <label class="opt"><input type="radio" name="has_car" value="yes" required> Yes</label>
+        <label class="opt"><input type="radio" name="has_car" value="no"> No</label>
+      </fieldset>
+      <fieldset class="yn">
+        <legend>Do you have a kitchen?</legend>
+        <label class="opt"><input type="radio" name="has_kitchen" value="yes" required> Yes</label>
+        <label class="opt"><input type="radio" name="has_kitchen" value="no"> No</label>
+      </fieldset>
+      <fieldset class="yn">
+        <legend>Is your current GPA above a 2.5?</legend>
+        <label class="opt"><input type="radio" name="gpa_above_25" value="yes" required> Yes</label>
+        <label class="opt"><input type="radio" name="gpa_above_25" value="no"> No</label>
+      </fieldset>
+      <fieldset class="yn">
+        <legend>Will you be taking at least 10 hours next semester?</legend>
+        <label class="opt"><input type="radio" name="hours_10_next_semester" value="yes" required> Yes</label>
+        <label class="opt"><input type="radio" name="hours_10_next_semester" value="no"> No</label>
+      </fieldset>
+
+      <label for="grad_semester">When do you plan to graduate?</label>
+      <div style="display:flex;gap:0.75rem;">
+        <select id="grad_semester" name="grad_semester" required><option value="">Semester</option><option>Spring</option><option>Summer</option><option>Fall</option></select>
+        <select id="grad_year" name="grad_year" required><option value="">Year</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option><option>2031</option></select>
+      </div>
+      <label for="hours">How many hours per week are you willing to put into FFAC?</label>
+      <input id="hours" name="hours_per_week" type="number" min="1" max="80" inputmode="numeric" required>
+
+      <fieldset class="yn">
+        <legend>Will you be able to attend the biweekly general meeting and the biweekly officer meeting on Wednesdays at 5:30 PM?</legend>
+        <label class="opt"><input type="radio" name="can_attend_meetings" value="yes" required> Yes</label>
+        <label class="opt"><input type="radio" name="can_attend_meetings" value="no"> No</label>
+      </fieldset>
+
+      <label for="food">What is your favorite food?</label>
+      <input id="food" name="favorite_food" type="text" required maxlength="200">
+
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button id="go" class="btn btn-solid" type="submit">Submit application</button>
+      <div id="msg" class="form-msg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-wrap">
+    <div class="brand-col">
+      <strong style="color:white;">Foodies For A Cause</strong>
+      <p style="max-width:320px; font-size:0.9rem;">A social service organization at Texas A&amp;M. We volunteer with food banks, throw potlucks and cookouts, and celebrate food through history, science, and culture.</p>
+    </div>
+    <div>
+      <strong style="color:white;">Explore</strong><br>
+      <a href="meetings.html">Meetings</a><br>
+      <a href="events/fundraisers.html">Fundraisers</a><br>
+      <a href="events/service.html">Service Events</a><br>
+      <a href="events/social.html">Social Events</a><br>
+      <a href="events/food-drives.html">Food Drives</a>
+    </div>
+    <div>
+      <strong style="color:white;">More</strong><br>
+      <a href="officers.html">Officers</a><br>
+      <a href="https://www.zeffy.com/en-US/donation-form/help-feed-those-in-need" target="_blank" rel="noopener">Donate</a><br>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 Foodies For A Cause, a 501(c)(3) nonprofit organization (EIN 42-4448383). All rights reserved.</div>
+</footer>
+
+<script src="js/nav.js"></script>
+<script src="js/officer-apply.js"></script>
+</body>
+</html>
