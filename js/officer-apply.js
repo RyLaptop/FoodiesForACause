@@ -2,8 +2,8 @@
 const SB = "https://rtzmvgpomudzxumlnmyh.supabase.co", KEY = "sb_publishable_GX60hLmCo8t7SU48Zkee1w_gr79c7MJ";
 const $ = id => document.getElementById(id);
 const say = (t, ok) => { const m = $("msg"); m.textContent = t; m.className = "form-msg " + (ok ? "ok" : "err"); };
-const RANKS = ["ftv_rank", "social_rank", "outreach_rank"];
-// "Equally interested" turns off the three rank dropdowns.
+const RANKS = ["ftv_rank", "social_rank", "fundraising_rank", "outreach_rank"];
+// "Equally interested" turns off the four rank dropdowns.
 $("equal").addEventListener("change", () => RANKS.forEach(r => { $(r).disabled = $("equal").checked; if ($("equal").checked) $(r).value = ""; }));
 $("af").addEventListener("submit", async e => {
   e.preventDefault();
@@ -15,7 +15,7 @@ $("af").addEventListener("submit", async e => {
   if (!/^[^@\s]+@([a-z0-9-]+\.)*tamu\.edu$/i.test(email)) return say("Please enter your TAMU email (it ends in tamu.edu).");
   if (phone.replace(/\D/g, "").length < 10) return say("Please enter a valid phone number.");
   const equal = $("equal").checked, ranks = RANKS.map(r => Number(d.get(r)) || null);
-  if (!equal && (ranks.includes(null) || new Set(ranks).size !== 3)) return say("Rank the three positions 1, 2 and 3 with no repeats, or check that you are equally interested in all three.");
+  if (!equal && (ranks.includes(null) || new Set(ranks).size !== 4)) return say("Rank the four positions 1, 2, 3 and 4 with no repeats, or check that you are equally interested in all four.");
   for (const [k, label] of [["leadership_experience", "past leadership experience"], ["relevant_experience", "relevant experience"], ["why_officer", "why you want to be an officer"]])
     if (v(k).length < 2) return say("Please answer the question about " + label + ".");
   const yn = ["has_car", "has_kitchen", "gpa_above_25", "hours_10_next_semester", "can_attend_meetings"];
@@ -26,7 +26,7 @@ $("af").addEventListener("submit", async e => {
   if (v("favorite_food").length < 2) return say("Please tell us your favorite food.");
   const body = {
     name, email, phone, equal_interest: equal,
-    ftv_rank: equal ? null : ranks[0], social_rank: equal ? null : ranks[1], outreach_rank: equal ? null : ranks[2],
+    ftv_rank: equal ? null : ranks[0], social_rank: equal ? null : ranks[1], fundraising_rank: equal ? null : ranks[2], outreach_rank: equal ? null : ranks[3],
     leadership_experience: v("leadership_experience"), relevant_experience: v("relevant_experience"), why_officer: v("why_officer"),
     graduation: d.get("grad_semester") + " " + d.get("grad_year"), hours_per_week: hours, favorite_food: v("favorite_food")
   };
