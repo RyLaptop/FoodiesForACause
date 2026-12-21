@@ -541,6 +541,9 @@ h2.section-title {
 .officer-card.card-open:hover { box-shadow: none; }
 .officer-card.card-open .officer-photo { background: transparent; border-bottom: 2px dashed var(--border-strong); }
 
+.officer-card.position-open .officer-photo { background: #9a9a9a; }
+.officer-card.position-open .open-label { color: #fff; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.4rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
 .officer-card .info { padding: 18px; }
 .officer-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
 .officer-card .role {
