@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id);
 const EV = window.SIGNUP_EVENT; // set on pages tied to one dated event (see ftv-volunteer.html)
 // Past event: hide the form and say so.
 if (EV && EV.date < new Date().toLocaleDateString("en-CA")) {
-  document.querySelectorAll("form.native-form, .need-grid, .form-intro, .form-note, .manage-line").forEach(el => { el.hidden = true; });
+  document.querySelectorAll("form.native-form, .need-grid, .role-grid, .back-link, .form-intro, .form-note, .manage-line").forEach(el => { el.hidden = true; });
   const box = document.querySelector("main section .container");
   if (box) box.insertAdjacentHTML("afterbegin", '<p class="form-intro"><strong>This event has passed.</strong> Sign-ups are closed. See the <a href="calendar.html">calendar</a> for what is next.</p>');
 }

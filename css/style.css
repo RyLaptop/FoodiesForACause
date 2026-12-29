@@ -661,6 +661,7 @@ h2.section-title {
   word-break: break-word;
   font-size: 1.05rem;
 }
+@media (max-width: 480px) { .contact-info-grid .card h3 { font-size: 0.95rem; } }
 
 /* ---------- Donate ---------- */
 .donate-box {
@@ -990,6 +991,7 @@ nav a, .brand { white-space: nowrap; }
 }
 
 /* FTV volunteer needs */
+[hidden] { display: none !important; } /* the hidden attribute must win over display: grid/flex below */
 .need-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 560px; margin: 0 auto 1.5rem; }
 .need { border: 1px solid var(--border-strong); background: var(--warm-white); border-radius: var(--radius); padding: 14px 8px; text-align: center; }
 .need b { display: block; font-size: 2rem; line-height: 1.1; color: var(--maroon); }

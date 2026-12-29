@@ -102,8 +102,8 @@
       "Los miembros ayudan a planificar los próximos eventos de voluntariado y recaudaciones para los bancos de alimentos locales.",
     "Members practice kitchen skills and try new recipes together.":
       "Los miembros practican habilidades de cocina y prueban recetas nuevas juntos.",
-    "Members volunteer at the Brazos Valley Food Bank.":
-      "Los miembros son voluntarios en el Banco de Alimentos del Valle de Brazos.",
+    "Members volunteered at the Brazos Valley Food Bank.":
+      "Los miembros fueron voluntarios en el Banco de Alimentos del Valle de Brazos.",
     "Members volunteer with food banks and similar organizations across Bryan-College Station. Upcoming events are listed below.":
       "Los miembros son voluntarios en bancos de alimentos y organizaciones similares en Bryan-College Station. Los próximos eventos aparecen abajo.",
     "Members work directly with food banks and hunger-relief organizations across Bryan-College Station.":
@@ -122,8 +122,8 @@
       "Visitamos en grupo lugares de comida locales y divertidos en Bryan-College Station.",
     "Cooking & Baking Classes": "Clases de cocina y repostería",
     "Sessions on kitchen skills and new recipes.": "Sesiones sobre habilidades de cocina y recetas nuevas.",
-    "Our own program: bulk-cooked meals and free health screenings for Brazos County's homeless-heavy areas. Our first event on September 12 fed 53 people.":
-      "Nuestro propio programa: comidas cocinadas en grandes cantidades y exámenes de salud gratuitos para las zonas con más personas sin hogar del condado de Brazos. Nuestro primer evento, el 12 de septiembre, alimentó a 53 personas.",
+    "Our own program: bulk-cooked meals and free health screenings for Brazos County's homeless-heavy areas. Our first three events fed 270 people.":
+      "Nuestro propio programa: comidas cocinadas en grandes cantidades y exámenes de salud gratuitos para las zonas con más personas sin hogar del condado de Brazos. Nuestros primeros tres eventos alimentaron a 270 personas.",
     "potlucks, cookouts, and restaurant outings, plus volunteering with the Brazos Valley Food Bank, other food banks and kitchens, and the Aggieland Humane Society.":
       "comidas compartidas, parrilladas y salidas a restaurantes, además de voluntariado con el Banco de Alimentos del Valle de Brazos, otros bancos de alimentos y cocinas, y la Sociedad Humanitaria de Aggieland.",
     "a bake sale on 11/19 from 10 PM–1 AM and volunteering at the Brazos Valley Food Bank on 11/21, 8–10 AM.":
@@ -257,7 +257,7 @@
       "Hot dogs, hamburguesas y refrescos gratis, además de música y voleibol. Organizado junto con TAMU HOSA, nuestro primer evento en colaboración.",
     "Sunday 10/25, free burgers, hotdogs, and soda plus volleyball at the Junction, co-hosted with TAMU HOSA.":
       "Domingo 25/10, hamburguesas, hot dogs y refrescos gratis más voleibol en el Junction, organizado junto con TAMU HOSA.",
-    "Join us for a social night at Downtown Bryan’s First Friday.": "Acompáñanos en una noche social en el First Friday del centro de Bryan.",
+    "A social night at Downtown Bryan’s First Friday.": "Una noche social en el First Friday del centro de Bryan.",
     "Friday, December 4, 6 to 9 PM, Downtown Bryan. Join us for a social night at Downtown Bryan's First Friday. Sign up below.":
       "Viernes 4 de diciembre, de 6 a 9 PM, centro de Bryan. Acompáñanos en una noche social en el First Friday del centro de Bryan. Inscríbete abajo.",
     "Downtown Bryan": "Centro de Bryan", "Northgate, behind Bottlecap Alley": "Northgate, detrás de Bottlecap Alley",
@@ -288,6 +288,31 @@
     "Food drive for the Thanksgiving meal": "Colecta para la cena de Acción de Gracias",
     "Accepting": "Aceptando", "Announced": "Anunciado", "Through": "Hasta", "To be announced": "Por anunciar",
     "Location to be announced": "Lugar por anunciar", "November 13": "13 de noviembre", "November 20": "20 de noviembre",
+
+    // ---- officer application positions, past-event notice ----
+    "Read about the positions":
+      "Lee sobre los puestos",
+    "(click a button to see what each one involves):":
+      "(haz clic en un botón para ver en qué consiste cada uno):",
+    "Expectations for all positions:":
+      "Expectativas para todos los puestos:",
+    "Every officer is expected to make every General and Officer meeting (Wednesdays 5:30PM) and to keep the President and Vice President updated on their work. Each position also has a minimum number of events to attend each semester, listed above. If you can't make an event you are required to attend, you need a valid reason, which the President and Vice President decide. If you ever need help with your responsibilities, you can reach out to the President or Vice President at any time. We really encourage applying, but we also want to make sure that the time commitment and expectations of these positions are made clear, as if you are given a position you will be held to the expectations noted above, and not meeting them may result in removal from the position.":
+      "Se espera que cada oficial asista a todas las reuniones generales y de oficiales (miércoles a las 5:30 PM) y mantenga al presidente y al vicepresidente al tanto de su trabajo. Cada puesto también tiene un número mínimo de eventos a los que asistir cada semestre, indicado arriba. Si no puedes ir a un evento obligatorio, necesitas una razón válida, que deciden el presidente y el vicepresidente. Si alguna vez necesitas ayuda con tus responsabilidades, puedes acudir al presidente o al vicepresidente en cualquier momento. Te animamos mucho a solicitar, pero también queremos dejar claros el compromiso de tiempo y las expectativas de estos puestos: si recibes un puesto, se te exigirá cumplir las expectativas mencionadas, y no cumplirlas puede resultar en la remoción del puesto.",
+    "FTV Chair handles organizing every Feed The Valley event, from the location and volunteers to the menu, food, and handout. This includes tracking volunteer and meal RSVPs and attendance, reaching out to churches and local businesses as possible venues or sponsors, advertising FTV to community businesses and organizations, and planning a menu for each event that maximizes nutrition and taste while minimizing cost. The FTV Chair also buys the food for each event, maintains our partnership with the Brazos Valley Food Bank and FTV's other current partnerships, and works with the Research Chairs on FTV data and screenings, the Education Chair on associate screener volunteers, and Outreach on promotional media and event reminders. Feed The Valley occurs monthly and the FTV Chair is expected to make sure it is able to successfully happen every month that school is in session. This position requires that you attend every FTV event unless you have a serious exemption, and that you have a kitchen and car that you are willing to use to help with running the event. Given the size of this role, the FTV Chair is not required to attend other FFAC events besides General and Officer meetings.":
+      "El responsable de FTV organiza cada evento de Feed The Valley, desde el lugar y los voluntarios hasta el menú, la comida y el reparto. Esto incluye llevar el registro de voluntarios, reservas de comida y asistencia, contactar a iglesias y negocios locales como posibles sedes o patrocinadores, dar a conocer FTV entre negocios y organizaciones de la comunidad, y planear un menú para cada evento que maximice la nutrición y el sabor al menor costo. También compra la comida de cada evento, mantiene nuestra colaboración con el Brazos Valley Food Bank y los demás colaboradores actuales de FTV, y trabaja con los responsables de investigación en los datos y exámenes de FTV, con el responsable de educación en los evaluadores asociados voluntarios, y con Alcance en el material promocional y los recordatorios de eventos. Feed The Valley se realiza cada mes y se espera que el responsable de FTV logre que se lleve a cabo todos los meses en que haya clases. Este puesto requiere asistir a todos los eventos de FTV, salvo una excepción seria, y tener una cocina y un auto que estés dispuesto a usar para ayudar con el evento. Dado el tamaño de esta función, el responsable de FTV no tiene que asistir a otros eventos de FFAC, aparte de las reuniones generales y de oficiales.",
+    "Social Chair is expected to organize at least 4 social events per semester. These can include Foodie Excursions (trying out new, lesser-known or locally owned spots), cookouts, potlucks, and fun events like board games or crafts. Social Chair also plans the game for each General meeting, manages RSVPs and attendance for their events, works with Outreach to make flyers, and sends out reminders in Flare one week and one day before each event. This position requires that you have a car and are able to attend all social events, as well as at least 1 service event, 2 fundraisers, and 2 FTV events per semester.":
+      "Se espera que el responsable social organice al menos 4 eventos sociales por semestre. Pueden incluir excursiones gastronómicas (probar lugares nuevos, menos conocidos o de dueños locales), parrilladas, comidas compartidas y eventos divertidos como juegos de mesa o manualidades. También planea el juego de cada reunión general, maneja las confirmaciones y la asistencia de sus eventos, trabaja con Alcance para hacer volantes y envía recordatorios en Flare una semana y un día antes de cada evento. Este puesto requiere tener auto y poder asistir a todos los eventos sociales, además de al menos 1 evento de servicio, 2 recaudaciones y 2 eventos de FTV por semestre.",
+    "Fundraising Chair is responsible for Foodies For A Cause fundraising. As an organization we run heavily off of our fundraising events. This involves running and organizing bake sales, conducting outreach to possible venues for fundraisers. Our bake sales tend to occur at nights, so this position requires that you are able to attend all bake sales, have a car, and a kitchen you are willing to use for baking.":
+      "El responsable de recaudación se encarga de recaudar fondos para Foodies For A Cause. Como organización, dependemos mucho de nuestros eventos de recaudación. Esto implica organizar y dirigir ventas de pasteles y contactar posibles sedes para recaudaciones. Nuestras ventas de pasteles suelen ser de noche, así que este puesto requiere poder asistir a todas, tener auto y una cocina que estés dispuesto a usar para hornear.",
+    "Outreach Chair is responsible for community and student outreach for our organization, as well as running all of FFAC's social media and website. This involves making flyers for every upcoming event and General meeting (posted a week before), emailing student organizations about partnerships or speaking before their meetings, reaching out to businesses and individuals for donations, and working with the Service, Fundraising, and FTV Chairs to land partnerships or sponsors for their events. Outreach Chair also takes photos and videos at FFAC events and handles any email sent to FFAC that isn't a reply to another officer. This position requires a car, as some of the outreach will involve going to speak to businesses in person. Outreach has one of the more flexible schedules, with most of the work done on your own time, and requires attending at least 1 social event, 1 service event, 2 fundraisers, and 2 FTV events per semester.":
+      "El responsable de alcance se encarga del contacto con la comunidad y los estudiantes, y de manejar todas las redes sociales y el sitio web de FFAC. Esto implica hacer volantes para cada próximo evento y reunión general (publicados una semana antes), escribir a organizaciones estudiantiles sobre colaboraciones o para hablar antes de sus reuniones, contactar a negocios y personas para pedir donaciones, y trabajar con los responsables de servicio, recaudación y FTV para conseguir colaboradores o patrocinadores para sus eventos. También toma fotos y videos en los eventos de FFAC y responde los correos enviados a FFAC que no sean respuesta a otro oficial. Este puesto requiere auto, ya que parte del trabajo implica ir a hablar con negocios en persona. Alcance tiene uno de los horarios más flexibles, con la mayor parte del trabajo hecho a tu propio ritmo, y requiere asistir al menos a 1 evento social, 1 evento de servicio, 2 recaudaciones y 2 eventos de FTV por semestre.",
+    "This event has passed.":
+      "Este evento ya pasó.",
+    "Sign-ups are closed. See the":
+      "Las inscripciones están cerradas. Consulta el",
+    "for what is next.":
+      "para ver lo que sigue.",
+    "calendar": "calendario",
 
     // ---- calendar ----
     "Search": "Buscar", "Refresh": "Actualizar", "Date": "Fecha", "Where": "Dónde", "What": "Qué",
@@ -479,7 +504,7 @@
     "Fundraising Co-Chair": "Co-responsable de recaudación", "Education Chair": "Responsable de educación", "Outreach Chair": "Responsable de alcance", "Position Open": "Puesto vacante",
     "Officer Login": "Acceso de la directiva", "Officer login": "Acceso de la directiva", "Officer TAMU email": "Correo TAMU de la directiva",
     "Password": "Contraseña", "Sign in": "Iniciar sesión", "Sign out": "Cerrar sesión", "Signed in as": "Sesión iniciada como",
-    "Sign-ups, RSVPs, members, and messages. Officers only.": "Inscripciones, confirmaciones, miembros y mensajes. Solo para la directiva.",
+    "Sign-ups, RSVPs, members, messages, and officer applications. Officers only.": "Inscripciones, confirmaciones, miembros, mensajes y solicitudes de oficiales. Solo para la directiva.",
     "Use your officer TAMU email and the officer password. Ask Rylan if you do not have it.": "Usa tu correo TAMU de la directiva y la contraseña de la directiva. Pídesela a Rylan si no la tienes.",
     "Wrong email or password.": "Correo o contraseña incorrectos.", "Enter your email and password.": "Ingresa tu correo y contraseña.",
     "Filter by event date": "Filtrar por fecha del evento", "Filter by form": "Filtrar por formulario", "Search rows": "Buscar filas",
